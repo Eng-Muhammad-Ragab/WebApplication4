@@ -79,10 +79,6 @@ namespace WebApplication4.Services.implementation
         {
             _employeeContext.SaveChanges();
         }
-        public void Test()
-        {
-            
-        }
        
     }
 }
