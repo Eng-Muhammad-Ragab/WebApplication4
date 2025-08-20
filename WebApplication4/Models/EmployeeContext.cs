@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using EmployeeManagement.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace WebApplication4.Models
 {
@@ -9,5 +10,7 @@ namespace WebApplication4.Models
             
         }
         public DbSet<Employee> Employees { get; set; }
+
+        public DbSet<Department> Departments { get; set; }
     }
 }

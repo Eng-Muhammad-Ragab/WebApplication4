@@ -2,10 +2,13 @@ using Microsoft.EntityFrameworkCore;
 using WebApplication4.Models;
 using WebApplication4.Services.implementation;
 using WebApplication4.Services;
-using WebApplication4.Services.Contract; // Add this using directive for ContractCrudOperation
+using WebApplication4.Services.Contract;
+using EmployeeManagement.Models;
+using EmployeeManagement.Services.implementation; // Add this using directive for ContractCrudOperation
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddScoped<ContractCrudOperation<Employee>, EmpService>();
+builder.Services.AddScoped<ContractCrudOperation<Department>, DeptService>();
 builder.Services.AddDbContext<EmployeeContext>(
     options =>
     {

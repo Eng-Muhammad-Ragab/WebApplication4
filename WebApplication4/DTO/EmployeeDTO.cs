@@ -6,5 +6,7 @@
 
         public string Email { get; set; }
         public string phoneNumber { get; set; }
+
+        public int DeptId { get; set; }
     }
 }

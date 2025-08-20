@@ -30,6 +30,7 @@ namespace WebApplication4.Controllers
                 _employee.Name = employeeDTO.Name;
                 _employee.phoneNumber = employeeDTO.phoneNumber;
                 _employee.Email = employeeDTO.Email;
+                _employee.DeptId = employeeDTO.DeptId;
                 _empService.Create(_employee);
                 return Created("Created Successfully", employeeDTO);
             }
